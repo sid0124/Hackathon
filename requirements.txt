@@ -1,0 +1,99 @@
+# ===============================
+# Core Data & Math
+# ===============================
+numpy
+pandas
+scipy
+
+# ===============================
+# Visualization
+# ===============================
+matplotlib
+seaborn
+plotly
+
+# ===============================
+# Machine Learning
+# ===============================
+scikit-learn
+xgboost
+lightgbm
+
+# ===============================
+# Deep Learning (optional – include only if needed)
+# ===============================
+torch
+tensorflow
+
+# ===============================
+# NLP / LLM Core
+# ===============================
+nltk
+spacy
+transformers
+sentence-transformers
+
+# ===============================
+# Computer Vision
+# ===============================
+opencv-python
+pillow
+
+# ===============================
+# Web App / API Frameworks
+# ===============================
+streamlit
+fastapi
+uvicorn
+
+# ===============================
+# API & External Services
+# ===============================
+requests
+httpx
+python-dotenv
+pydantic
+
+# ===============================
+# LLM / AI APIs ⭐ (IMPORTANT)
+# ===============================
+openai
+groq
+huggingface-hub
+langchain
+langchain-community
+langchain-openai
+langchain-groq
+tiktoken
+
+# ===============================
+# Vector DB / RAG
+# ===============================
+faiss-cpu
+chromadb
+
+# ===============================
+# Cloud SDKs (optional)
+# ===============================
+boto3
+google-cloud-storage
+azure-ai-ml
+
+# ===============================
+# Utilities
+# ===============================
+tqdm
+joblib
+python-dateutil
+loguru
+
+# ===============================
+# Experiment Tracking
+# ===============================
+mlflow
+
+# ===============================
+# Jupyter (Local Dev)
+# ===============================
+jupyter
+ipykernel
